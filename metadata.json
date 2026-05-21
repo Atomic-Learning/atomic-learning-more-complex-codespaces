@@ -1,22 +1,19 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Atomic Learning: More Complex Codespaces",
+    "slug": "atomic-learning-more-complex-codespaces",
+    "description": "A discussion of how to include more complex and customised Codespaces in an Atomic Learning page.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "atomic-learning"
     ],
-    "duration": 0,
+    "duration": 2,
     "prerequisites": [
-        "",
-        ""
+        "codespaces-configuring-with-devcontainer-file",
+        "atomic-learning-including-codespaces",
+        "codespaces-specifying-vs-code-extensions-with-devcontainer-file"
     ],
     "related": [
-        "",
-        ""
     ]
 }
